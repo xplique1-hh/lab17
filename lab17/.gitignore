@@ -1,0 +1,9 @@
+lab-arrays
+test_arrays
+*.exe
+.vs/
+x64/
+Debug/
+Release/
+*.obj
+*.vcxproj.user
